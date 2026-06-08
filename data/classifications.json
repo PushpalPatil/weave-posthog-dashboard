@@ -1,0 +1,692 @@
+{
+  "49572": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Stripe data warehouse connection now uses OAuth instead of manual API keys, with automatic token refresh and Stripe Secret Store integration."
+  },
+  "49751": {
+    "category": "refactor",
+    "significance": 4,
+    "summary": "Decoupled feature flag evaluation contexts from tags into first-class models, fixing silent breakage and enabling independent lifecycle management."
+  },
+  "49839": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "MCP tool generation now supports hand-crafted Zod schemas to override auto-generated OpenAPI schemas, improving LLM tool usability."
+  },
+  "50099": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Adds rich UI components for feature flag visualization in MCP apps, enabling visual browsing and inspection beyond plain text responses."
+  },
+  "50103": {
+    "category": "chore",
+    "significance": 2,
+    "summary": "Added Storybook stories and snapshot tests for Mosaic design system components and MCP app views to aid developer documentation."
+  },
+  "50257": {
+    "category": "feature",
+    "significance": 5,
+    "summary": "Introduces a dedicated Node.js Temporal worker converting session replays to MP4 via Puppeteer, replacing Python with a purpose-built, autoscaling rasterization pipeline."
+  },
+  "50414": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Moved reverse proxy setup from a mandatory onboarding step to a contextual navigation banner, improving discoverability without blocking new users."
+  },
+  "50485": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Adds two-tier warn-then-enforce rate limiting with per-token overrides to the Rust flags service, enabling safe production rollout."
+  },
+  "50608": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Adds direct Postgres catalog and metadata support to HogQL, enabling schema discovery and foreign-key joins against external Postgres connections."
+  },
+  "50617": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Adds headless Puppeteer-based replay player for server-side rendering and migrates block listing from ClickHouse to recording-api service."
+  },
+  "50639": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Adds direct Postgres query execution to HogQL, enabling BI queries to run against external Postgres sources with connection validation."
+  },
+  "50652": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Delivers the complete frontend for direct Postgres/DuckDB query execution in PostHog's BI editor, including connection selection, autocomplete, and schema browsing."
+  },
+  "50831": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Adds activity logs querying to the MCP server via new API serializer, tool definitions, and generated TypeScript client code."
+  },
+  "50964": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Automates Stripe webhook setup and hog function creation during data warehouse onboarding, reducing manual configuration for real-time sync."
+  },
+  "51063": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Adds a Recent selections tab to the taxonomic filter, persisted in localStorage with deduplication, expiry, and team scoping."
+  },
+  "51238": {
+    "category": "migration",
+    "significance": 4,
+    "summary": "Migrated MCP UI apps from 12.5MB inlined HTML to Cloudflare Workers Static Assets, eliminating startup CPU limit risk."
+  },
+  "51341": {
+    "category": "infra",
+    "significance": 3,
+    "summary": "Adds an AI agent skill and significantly upgraded AST-based lint checks to enforce PostHog's product isolation architecture."
+  },
+  "51519": {
+    "category": "performance",
+    "significance": 4,
+    "summary": "Rust feature-flags service now uses Django's precomputed dependency graph metadata, eliminating per-request topological sort overhead with graceful fallback."
+  },
+  "51660": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Extends HogQL grammar and parser to support WITHIN GROUP syntax, enabling ordered-set aggregate functions like percentile_cont."
+  },
+  "51738": {
+    "category": "feature",
+    "significance": 2,
+    "summary": "Added connection ID dropdown to the debug query page, enabling queries beyond ClickHouse."
+  },
+  "51825": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Adds typed MCP tool wrappers for trends, funnels, retention, and traces queries via automated JSON Schema→Zod codegen pipeline."
+  },
+  "51854": {
+    "category": "performance",
+    "significance": 4,
+    "summary": "Adds Redis auth token cache with Django-side invalidation signals, eliminating per-request Postgres queries on high-traffic flag evaluation endpoints."
+  },
+  "51887": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Paths insight now defaults to readable full URLs and highlights connected nodes on hover for better visual path tracing."
+  },
+  "51941": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "DuckDB external connections now dynamically load available functions for accurate HogQL autocomplete and metadata validation."
+  },
+  "51945": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Added comprehensive prompt files and config system improvements to guide AI agents using trends, funnel, and retention MCP tools."
+  },
+  "52023": {
+    "category": "performance",
+    "significance": 4,
+    "summary": "Eliminates per-request PostgreSQL cohort lookups in the Rust flags service by preloading cohort definitions into the hypercache at write time."
+  },
+  "52036": {
+    "category": "infra",
+    "significance": 3,
+    "summary": "Visual Review CLI integrated into Storybook and Playwright CI pipelines, automating baseline hash tracking and approval workflows."
+  },
+  "52058": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Adds multi-schema support for Postgres direct connections in the data warehouse SQL editor, enabling richer enterprise data setups."
+  },
+  "52234": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Adds a 'skip HogQL mode' escape hatch to send SQL directly to external Postgres connections, bypassing HogQL translation."
+  },
+  "52324": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Adds OAuth Client ID Metadata Document support, enabling MCP clients like Claude Code to integrate with PostHog without pre-registration."
+  },
+  "52370": {
+    "category": "fix",
+    "significance": 4,
+    "summary": "Adds periodic Redis auth-token cache verification and retry-exhaustion alerting to prevent revoked tokens from authenticating indefinitely."
+  },
+  "52408": {
+    "category": "feature",
+    "significance": 5,
+    "summary": "Introduces fail-closed tenant isolation enforcement across Django models, replacing silent multi-tenant data leaks with hard errors via ContextVar-scoped team filtering."
+  },
+  "52567": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Replaces unreliable WarpStream/Bento pipeline with a custom Kafka consumer that batches webhook messages by schema into S3 with at-least-once delivery guarantees."
+  },
+  "52603": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Adds rate-limit allowlist bypass to Rust flags service, achieving parity with Django's RATE_LIMITING_ALLOW_LIST_TEAMS behavior."
+  },
+  "52606": {
+    "category": "infra",
+    "significance": 4,
+    "summary": "Adds end-to-end sandboxed eval harness for the HogAI agent with parallelizable Docker-based task runners, trace capture, and isolated per-test data."
+  },
+  "52614": {
+    "category": "infra",
+    "significance": 3,
+    "summary": "Adds cross-language contract tests and a golden fixture to catch Python-Rust schema mismatches in the hypercache serialization boundary."
+  },
+  "52732": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "MCP server now provides agents with user/org context and PoE mode, matching PostHog AI's context awareness for accurate SQL generation."
+  },
+  "52742": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Enables mixed person+group targeting in a single feature flag, removing a longstanding architectural restriction with full backend/frontend support."
+  },
+  "52793": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Adds a Rust HyperCacheWriter that dual-writes to Redis and S3 in Django-compatible formats, enabling gradual migration of cache writes from Python to Rust."
+  },
+  "53018": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Adds folder organization for SQL editor saved views with drag-and-drop support, new DB model, and API endpoints."
+  },
+  "53048": {
+    "category": "feature",
+    "significance": 2,
+    "summary": "Added unified dev-environment health check command and rate-limited contextual hints to the internal hogli CLI tool."
+  },
+  "53095": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Adds a structured AI skill for exploring LLM traces, with reference docs and reusable query scripts for the AI assistant."
+  },
+  "53104": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Relocated scattered inline product settings into a unified context panel Settings section, improving navigation consistency across features."
+  },
+  "53270": {
+    "category": "performance",
+    "significance": 3,
+    "summary": "Virtualized the database schema tree component to handle very large schemas without DOM performance degradation."
+  },
+  "53340": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Generalizes property pinning from replay-only into the core TaxonomicFilter, with persistent team-scoped storage and automatic migration of existing pins."
+  },
+  "53371": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Adds a single-tool exec mode for MCP that collapses all PostHog tools into one CLI-style interface with token-aware progressive schema exploration."
+  },
+  "53516": {
+    "category": "refactor",
+    "significance": 3,
+    "summary": "Replaced naive same-category cross-sell logic with a weighted probabilistic candidate selector, improving product recommendation quality with property-tested invariants."
+  },
+  "53580": {
+    "category": "migration",
+    "significance": 4,
+    "summary": "Replaced legacy Playwright-based VideoExportWorkflow with deterministic Node.js rasterizer for all session recording video exports, deleting ~1400 lines of old infrastructure."
+  },
+  "53762": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Improved developer experience for internal devbox tooling: Tailscale fallback, SSH auto-config, Cursor IDE support, dotfiles prompt, and macOS Keychain token caching."
+  },
+  "53840": {
+    "category": "migration",
+    "significance": 4,
+    "summary": "Completes Session Replay's full migration off Celery to Temporal, adding fan-out playlist counting with Redis cooldown and expiry-aware incremental logic."
+  },
+  "53855": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Adds a contextual banner in the insight builder letting users save autocapture element filters directly as reusable actions without leaving the workflow."
+  },
+  "53858": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Added inline save-as-action dialog to events table, consolidating action-creation logic into a shared utility replacing scattered implementations."
+  },
+  "53885": {
+    "category": "infra",
+    "significance": 3,
+    "summary": "Adds a rolling-window CI alert that fires only after 30 minutes of sustained master failures, eliminating flake noise."
+  },
+  "53992": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Adds Stage 1 of realtime cohort backfill: behavioral filter extraction, Redis storage, and bytecode combining for historical event data ingestion."
+  },
+  "54064": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Adds end-to-end SSE-based progress tracking for AI session summarization, replacing a blank spinner with granular phase and frame-level feedback."
+  },
+  "54120": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Adds Temporal child workflow to backfill behavioral cohort evaluation by streaming ClickHouse events through HogVM bytecode filters into Kafka."
+  },
+  "54311": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Adds workspace sharing commands and fixes Coder CLI version-pinning/path conflicts that caused infinite reinstall loops in devbox setup."
+  },
+  "54416": {
+    "category": "infra",
+    "significance": 4,
+    "summary": "Replaced jest-image-snapshot's patch-and-commit visual regression gate with a dedicated Visual Review service as the sole blocking CI check."
+  },
+  "54518": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Ports feature flag cache building from Python to Rust, enabling type-safe read/write parity and in-process cache-miss recovery."
+  },
+  "54602": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Users can now create static cohorts directly from filter criteria, eliminating a painful multi-step workaround involving dynamic cohort duplication."
+  },
+  "54653": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Exposes PostHog subscription CRUD as MCP tools with an AI skill for managing email/Slack insight deliveries via agents."
+  },
+  "54698": {
+    "category": "infra",
+    "significance": 4,
+    "summary": "Extends OpenAPI codegen pipeline to auto-generate Zod runtime validation schemas across all product frontends, eliminating manual or missing input validation."
+  },
+  "54769": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Adds an endpoint to reconstruct historical feature flag state by reverse-applying activity logs, enabling debugging and audit workflows."
+  },
+  "54782": {
+    "category": "performance",
+    "significance": 4,
+    "summary": "Tolerance hash cache eliminates ~920 redundant pixel diffs per CI run, cutting visual review processing from ~3min to near-zero for rendering noise."
+  },
+  "54783": {
+    "category": "infra",
+    "significance": 3,
+    "summary": "Adds a CLI command that scores each product's architectural maturity across five dimensions, surfacing isolation progress as a heatmap."
+  },
+  "54784": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Adds opt-in LLM-powered change summaries to subscription deliveries, helping recipients understand what shifted between insight snapshots."
+  },
+  "54941": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Adds pie chart visualization to the SQL editor, expanding data visualization options for analysts querying PostHog directly."
+  },
+  "55013": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "New Rust CLI proactively warms the flags hypercache on cold starts, eliminating slow responses after cache flushes."
+  },
+  "55120": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Shipped a full-page Stripe App dashboard surfacing live PostHog events, experiments, and feature flags for Stripe Session launch."
+  },
+  "55250": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Adds Plain.com as a data warehouse source, enabling incremental sync of customer support customers, threads, and timeline entries via GraphQL."
+  },
+  "55340": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Adds snapshot quarantine system to visual review, preventing known-flaky stories from blocking PRs while preserving coverage metrics."
+  },
+  "55495": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Adds MCP tools for creating, updating, and deleting insight variables, plus fixes HogQLQuery validation to work without wrapping nodes."
+  },
+  "55534": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Adds detached daemon mode to phrocs dev stack tool, enabling headless CI/Coder/agent workflows with IPC-based lifecycle management."
+  },
+  "55541": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Moved BAA/DPA legal document generation in-app with full backend model, webhook signing flow, audit trail, and org-scoped permissions."
+  },
+  "55551": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Adds a dedicated schema detail scene with metrics visibility, decluttering the overloaded schemas table and surfacing warehouse sync metrics in the UI."
+  },
+  "55574": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Adds read-only MCP tools for visual review data plus PR/commit/branch filtering, enabling agents to query visual regression CI results directly."
+  },
+  "55724": {
+    "category": "refactor",
+    "significance": 4,
+    "summary": "Replaced a shared hourly clustering cron with per-team 5-minute Temporal schedules, eliminating team-level interference and reducing summarization latency."
+  },
+  "55734": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Adds MCP consumer self-identification header and PostHog Code-specific UI app surfacing in the exec tool response."
+  },
+  "55816": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Replaced fragile Zapier-mediated PandaDoc/Slack integration with direct first-party webhook handling, eliminating silent failures in BAA/DPA legal document signing flow."
+  },
+  "55954": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Adds four AI agent skills and enables eight MCP tools to guide warehouse source setup, sync tuning, failure diagnosis, and health auditing."
+  },
+  "56090": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Adds searchable person picker for feature flag targeting, letting users find people by name/email instead of pasting opaque UUIDs."
+  },
+  "56127": {
+    "category": "infra",
+    "significance": 3,
+    "summary": "Replaces legacy backend test-selection shadow workflow with a Snob-based approach, deleting 1095 lines and adding smarter Django-aware test filtering."
+  },
+  "56132": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Adds incremental sync for HubSpot CRM via search API with windowed cursoring, eliminating costly full-refreshes for large portals."
+  },
+  "56229": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Adds configurable promoted_property to EventDefinition, replacing hardcoded logic and enabling custom events to surface key properties across the UI."
+  },
+  "56652": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Adds a shared tracked HTTP transport for all warehouse sources, providing uniform OTel metrics, structured logging, and operator-controlled request/response sample capture."
+  },
+  "56726": {
+    "category": "refactor",
+    "significance": 3,
+    "summary": "Extracted duplicated ACP log parsing into a tested, typed LogParser module, improving maintainability of eval scorers."
+  },
+  "56728": {
+    "category": "infra",
+    "significance": 3,
+    "summary": "Stamphog PR approval agent now intelligently retains bot approvals on trivial commits, eliminating unnecessary re-review cycles for benign changes."
+  },
+  "56859": {
+    "category": "infra",
+    "significance": 3,
+    "summary": "Dagster CI tests now run across 3 parallel shards, cutting pipeline time from 30+ minutes to ~15 minutes per shard."
+  },
+  "56868": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Adds a full snapshot history scene for visual regression review, replacing cramped rail history with a navigable timeline and backend support."
+  },
+  "56935": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Expanded Customer.io warehouse source with 10 new App API tables and automated webhook provisioning, eliminating manual setup friction."
+  },
+  "56963": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Adds a full snapshots overview page for visual review, giving teams a project-wide baseline surface with filtering, sparklines, and quarantine tracking."
+  },
+  "56972": {
+    "category": "refactor",
+    "significance": 3,
+    "summary": "Consolidated four scattered CI workflow linter scripts into a single extensible `hogli lint:workflows` command with typed models and a unified test suite."
+  },
+  "57007": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Simplified feature flag targeting UI from four cards to two, enabling per-condition group-type scope without backend changes."
+  },
+  "57150": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Introduces a shadow-keyspace billing aggregator to safely validate batched Redis writes against production counts before cutting over from per-request increments."
+  },
+  "57216": {
+    "category": "infra",
+    "significance": 3,
+    "summary": "Adds CI pipeline instrumentation that ships per-test timing data as OTLP traces to PostHog, enabling DevEx to identify slow backend tests previously hidden by shard-balancing caps."
+  },
+  "57467": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Adds task tracking to comments with completion state, DB migration, REST actions, and UI across replay and data-management views."
+  },
+  "57472": {
+    "category": "infra",
+    "significance": 3,
+    "summary": "Added five sandboxed evals and eight scorers to validate AI agent CLI tool usage patterns, plus prompt template improvements to reduce agent errors."
+  },
+  "57499": {
+    "category": "refactor",
+    "significance": 3,
+    "summary": "Unified MCP prompt templates into composable sections with a single InstructionsFormatter, eliminating drift between exec and tools modes."
+  },
+  "57624": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Splits visual diff signals into pixel/structural kinds with cluster panels and quarantine controls, making flake triage actionable instead of opaque."
+  },
+  "57694": {
+    "category": "fix",
+    "significance": 3,
+    "summary": "Forces AI agents to discover warehouse schema before querying system tables, preventing failures from guessed column names."
+  },
+  "57702": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Cohorts now have full edit history tracking, showing who changed what and when via an integrated ActivityLog component."
+  },
+  "57752": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Adds pganalyze as a signals source, routing database performance findings into PostHog's unified signals inbox alongside Zendesk, Linear, and GitHub."
+  },
+  "57824": {
+    "category": "migration",
+    "significance": 3,
+    "summary": "Migrates Claude OAuth token storage from macOS Keychain to Coder user secrets, preventing devbox breakage after infra upgrade."
+  },
+  "57871": {
+    "category": "migration",
+    "significance": 4,
+    "summary": "Upgraded OpenAPI spec from 3.0.3 to 3.1, eliminating nullable workarounds and producing cleaner TypeScript/Zod generated code across the frontend."
+  },
+  "57907": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Adds staff-only MSA document type with Django admin upload flow, S3 storage integration, and Slack notifications for counter-signed PDFs."
+  },
+  "57963": {
+    "category": "refactor",
+    "significance": 4,
+    "summary": "Bulk selection logic consolidated into LemonTable, eliminating duplicated code across feature flags, dashboards, and saved insights while enabling future reuse."
+  },
+  "58128": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Establishes backend data layer for Replay Vision, a new sub-product enabling AI-powered lens analysis of session recordings."
+  },
+  "58203": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Adds gated CRUD REST API for replay vision lenses and observations, enabling frontend management without Django admin."
+  },
+  "58273": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Adds Temporal-backed workflow and API endpoint to apply vision lenses to sessions, establishing the Replay Vision pipeline foundation."
+  },
+  "58400": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Adds UserInterviewTopic model, REST API, and MCP tools to plan user interviews with audience targeting before execution."
+  },
+  "58607": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Completes Replay Vision Phase 1 by wiring Gemini AI calls into the full observation workflow with robust lifecycle management and 143 tests."
+  },
+  "58637": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Adds MCP-exposed add/remove interviewee actions to unblock agents from editing user-interview topic audiences without a UI."
+  },
+  "59017": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Adds a cloud-only endpoint exposing LLM token spend breakdowns per user for PostHog Code's in-app analytics."
+  },
+  "59126": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Adds MCP hint toasts and empty-state cards across PostHog surfaces to nudge users toward AI agent workflows, with opt-out persistence."
+  },
+  "59163": {
+    "category": "performance",
+    "significance": 4,
+    "summary": "Redis-backed stale-while-revalidate cache for MCP context-mill resources eliminates ~20% GitHub API throttling with writer locks and Prometheus metrics."
+  },
+  "59188": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Adds hands-free voice mode to Max AI chat via ElevenLabs STT/TTS integration, targeting mobile users in motion."
+  },
+  "59225": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Adds mutagen-powered local-to-remote file sync for Coder devboxes, enabling iterative development without repeated git pushes."
+  },
+  "59294": {
+    "category": "feature",
+    "significance": 2,
+    "summary": "Adds reset flags and confirmation gate to internal devbox setup CLI, fixing inability to undo saved dotfiles/git config."
+  },
+  "59457": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Full RevenueCat data warehouse source implemented with REST pull, cursor pagination, webhook ingestion, and comprehensive test coverage."
+  },
+  "59550": {
+    "category": "fix",
+    "significance": 3,
+    "summary": "Eliminated ~96k spurious flag cache mismatches by normalizing null handling and preserving unknown JSONB keys through Rust deserialization."
+  },
+  "59718": {
+    "category": "fix",
+    "significance": 2,
+    "summary": "Bumped cargo-dist to clear CVEs in axios, follow-redirects, minimatch, and brace-expansion from the published CLI npm installer."
+  },
+  "60179": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Adds opt-in per-team request/response body logging for the Rust feature-flags service, enabling production debugging without broad traffic exposure."
+  },
+  "60317": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Adds a private read layer with four typed analytics endpoints powering both UI and MCP tools for CI/PR engineering metrics."
+  },
+  "60320": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Adds EU (Frankfurt) region support to hogli devbox, enabling engineers to provision development environments outside us-east-1."
+  },
+  "60439": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Adds gRPC interceptors with OTel metrics, logging, and sample capture for BigQuery and Google Ads warehouse sources, closing a major observability gap."
+  },
+  "60677": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Adds multivariate A/B experiment infrastructure for a personalized sidebar entry driven by onboarding intent, with Redis caching and localStorage override."
+  },
+  "60700": {
+    "category": "refactor",
+    "significance": 4,
+    "summary": "Decentralized 280 API route registrations from a 1700-line monolith into per-product route files, establishing locality of behaviour across 36 products."
+  },
+  "61014": {
+    "category": "feature",
+    "significance": 5,
+    "summary": "Implements full runtime MCP client support in the agent loop, enabling agents to connect to external tools like Linear and GitHub via the AgentSpec."
+  },
+  "61028": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "End-to-end cron scheduler for agents ships with idempotency, catch-up semantics, and distributed-safe double-fire prevention."
+  },
+  "61042": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Wires MCP tool support end-to-end in production: resolver construction, schema fixes, and per-tool approval gating now all work at runtime."
+  },
+  "61143": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Full ServiceNow Table API integration ships incremental sync, dual auth, retry logic, and 12 ITSM tables for enterprise customers."
+  },
+  "61152": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Full Okta data warehouse integration implemented with incremental sync, pagination, retry logic, and comprehensive test coverage across six endpoints."
+  },
+  "61502": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Moved replay scanner pagination, filtering, and sorting server-side, fixing silent 100-row truncation and adding a Postgres stats aggregation endpoint."
+  },
+  "61503": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Exposes PostHog heatmap data (clicks, rage clicks, scroll depth) to AI agents via seven new MCP tools with a guided assessment skill."
+  },
+  "61560": {
+    "category": "feature",
+    "significance": 3,
+    "summary": "Moved scanner list pagination, filtering, and sorting server-side, fixing broken creator dropdown and improving scalability."
+  },
+  "61590": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Full Datadog import source implemented with resumable syncs, retry logic, auth validation, and 10 endpoint streams across logs, monitors, and incidents."
+  },
+  "61664": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Fully implements GitLab data warehouse source with 10 endpoints, incremental sync, SSRF protection, and Redis-backed resumable pagination."
+  },
+  "61667": {
+    "category": "feature",
+    "significance": 4,
+    "summary": "Full Amplitude-to-warehouse import implemented end-to-end with incremental event sync, resumable streaming, and regional auth support."
+  }
+}
